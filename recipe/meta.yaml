@@ -3,7 +3,7 @@
 
 package:
   name: r-geeasy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 25c85ed144fa7c22dbbb3c05d55890c5f73563ee84503983b6ef2bc6ab1e0ba2
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
